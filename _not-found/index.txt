@@ -1,0 +1,24 @@
+1:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+9:"/_next/static/chunks/2-ue40fbvxqhl.js"
+a:I[22016,["$4","$9"],""]
+b:I[97367,["$4"],"OutletBoundary"]
+c:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[97367,["$4"],"$e"]
+11:"MetadataBoundary"
+12:I[97367,["$4"],"$11"]
+14:I[68027,["$4"],"default",1]
+:HL["/_next/static/chunks/2wh8ug8w6cywm.css","style"]
+7:X
+8:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"wrap subpage","children":[["$","h1",null,{"children":"404"}],["$","p",null,{"children":"Страница не найдена / Page not found"}],["$","$La",null,{"className":"button primary","href":"/","children":"На главную / Home"}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/2-ue40fbvxqhl.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":false,"v":null}}]]
+3:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q8"}]]
+0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2wh8ug8w6cywm.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$Lf",null,{"children":"$L10"}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$L13"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$14",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2wh8ug8w6cywm.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"3T9YWhkeOk0_LHV0bvDT_"}
+7:C
+2:["$","html",null,{"lang":"ru","children":["$","body",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"wrap subpage","children":[["$","h1",null,{"children":"404"}],["$","p",null,{"children":"Страница не найдена / Page not found"}],["$","$La",null,{"className":"button primary","href":"/","children":"На главную / Home"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+15:I[27201,["$4"],"IconMark"]
+d:null
+13:[["$","title","0",{"children":"Ermoloff Digital"}],["$","meta","1",{"name":"robots","content":"index, follow"}],["$","meta","2",{"property":"og:title","content":"Ermoloff Digital"}],["$","meta","3",{"property":"og:site_name","content":"Ermoloff Digital"}],["$","meta","4",{"property":"og:image","content":"https://nkspeek.github.io/media/social.png"}],["$","meta","5",{"property":"og:type","content":"website"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"Ermoloff Digital"}],["$","meta","8",{"name":"twitter:image","content":"https://nkspeek.github.io/media/social.png"}],["$","link","9",{"rel":"icon","href":"/icon.svg?icon.1l-ogxeaxcn0_.svg","sizes":"any","type":"image/svg+xml"}],["$","$L15","10",{}]]

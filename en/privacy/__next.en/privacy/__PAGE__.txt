@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/_next/static/chunks/2-ue40fbvxqhl.js"
+6:I[22016,["$2","$5"],""]
+f:"/_next/static/chunks/006j6z2tajzmg.js"
+10:"/_next/static/chunks/1zy_67jcr2i5e.js"
+11:I[58562,["$2","$f","$10"],"Brand"]
+12:I[5014,["$2","$f","$10"],"default"]
+13:I[97367,["$2"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2"],"$19"]
+1b:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2wh8ug8w6cywm.css","style"]
+8:X
+b:X
+b:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","main",null,{"className":"subpage legal wrap","children":[["$","div",null,{"className":"subpage-top","children":[["$","$L11",null,{"lang":"en"}],["$","a",null,{"href":"/en","children":[["$","$L12",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"size":16}]," ","Home"]}]]}],["$","h1",null,{"children":"Privacy policy"}],["$","p",null,{"children":"The operator has not published these terms yet. Online brief delivery is disabled."}],["$","a",null,{"className":"button secondary","href":"https://t.me/ermoloffdigital","children":["Contact the studio"," ",["$","$L12",null,{"icon":{"name":"arrow-up-right","size":24,"node":[["path",{"d":"M7 7h10v10","key":"1tivn9"}],["path",{"d":"M7 17 17 7","key":"1vkiza"}]]},"size":17}]]}]]}],["$","footer",null,{"className":"footer wrap","children":[["$","div",null,{"className":"footer-top","children":[["$","div",null,{"children":[["$","$L11",null,{"lang":"en"}],["$","p",null,{"children":"From idea to digital reality."}]]}],["$","nav",null,{"aria-label":"Footer navigation","children":[["$","a","services",{"href":"/en#services","children":"Services"}],["$","a","work",{"href":"/en#work","children":"Work"}],["$","a","about",{"href":"/en#about","children":"About"}],["$","a","contact",{"href":"/en#contact","children":"Contact"}]]}],["$","div",null,{"className":"footer-contacts","children":[["$","a",null,{"href":"https://t.me/ermoloffdigital","target":"_blank","rel":"noreferrer","children":["Telegram ",["$","$L12",null,{"icon":"$e:0:1:d:r:props:children:0:0:props:children:3:props:children:2:props:icon","size":15}]]}],"",["$","a",null,{"href":"https://github.com/nkspeek","target":"_blank","rel":"noreferrer","children":["GitHub ",["$","$L12",null,{"icon":"$e:0:1:d:r:props:children:0:0:props:children:3:props:children:2:props:icon","size":15}]]}]]}]]}],["$","div",null,{"className":"footer-bottom","children":[["$","small",null,{"children":["© ",2026," Ermoloff Digital"]}],["$","div",null,{"children":[["$","a",null,{"href":"/en/privacy","children":"Privacy policy"}],["$","a",null,{"href":"/en/consent","children":"Data processing consent"}]]}],"$undefined"]}]]}]],[["$","script","script-0",{"src":"/_next/static/chunks/006j6z2tajzmg.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1zy_67jcr2i5e.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+c:[["children",{"s":"privacy","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"en","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2wh8ug8w6cywm.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"wrap subpage","children":[["$","h1",null,{"children":"404"}],["$","p",null,{"children":"Страница не найдена / Page not found"}],["$","$L6",null,{"className":"button primary","href":"/","children":"На главную / Home"}]]}],[]]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Privacy policy | Ermoloff Digital"}],["$","meta","1",{"name":"robots","content":"noindex"}],["$","meta","2",{"property":"og:title","content":"Privacy policy | Ermoloff Digital"}],["$","meta","3",{"property":"og:site_name","content":"Ermoloff Digital"}],["$","meta","4",{"property":"og:image","content":"https://nkspeek.github.io/media/social.png"}],["$","meta","5",{"property":"og:type","content":"website"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"Privacy policy | Ermoloff Digital"}],["$","meta","8",{"name":"twitter:image","content":"https://nkspeek.github.io/media/social.png"}],["$","link","9",{"rel":"icon","href":"/icon.svg?icon.1l-ogxeaxcn0_.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","10",{}]]}]}],null]}],null]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"3T9YWhkeOk0_LHV0bvDT_"}
+15:null
+8:300
+1d:true
+8:C
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"
